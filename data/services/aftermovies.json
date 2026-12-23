@@ -6,6 +6,17 @@
   "periode": "2023 — 2026",
   "medias": [
     {
+      "titre": "TRACK DAY - MAGNY COURS",
+      "type": "",
+      "image": "https://i.ytimg.com/vi/9ri9FVyykvU/maxresdefault.jpg",
+      "alt": "TRACK DAY - MAGNY COURS",
+      "video": "",
+      "lien": "https://youtu.be/9ri9FVyykvU",
+      "poster": "photo",
+      "format": "m-w",
+      "categorie": ""
+    },
+    {
       "video": "",
       "image": "https://i.ytimg.com/vi/0-YCjc1gbKA/maxresdefault.jpg",
       "titre": "CAR BRUNCH - PLACE VENDÔME",
